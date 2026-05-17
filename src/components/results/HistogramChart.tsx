@@ -192,7 +192,7 @@ export default function HistogramChart({ bins, cdfPoints, budgetedStaff, mean, f
         <span className="flex items-center gap-1"><span className="w-3 h-2 rounded-sm bg-red-500/60 inline-block" /> Service Level Risk</span>
         <span className="flex items-center gap-1"><span className="w-3 h-2 rounded-sm bg-green-500/60 inline-block" /> Covered by Flex</span>
         <span className="flex items-center gap-1"><span className="w-3 h-2 rounded-sm bg-blue-500/50 inline-block" /> Expense Risk</span>
-        <span className="flex items-center gap-1"><span className="w-3 h-1 bg-yellow-400 inline-block" /> Mean</span>
+        <span className="flex items-center gap-1"><span className="w-3 h-1 bg-cyan-400 inline-block" /> Mean</span>
         <span className="flex items-center gap-1"><span className="w-3 h-1 bg-green-500 inline-block border-dashed" /> Budget</span>
       </div>
       <div className="h-72">

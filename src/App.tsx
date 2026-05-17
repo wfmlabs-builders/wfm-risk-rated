@@ -412,7 +412,7 @@ export default function App() {
                 <div className="space-y-1 text-[11px]">
                   <div className="flex justify-between"><span className="text-green-400">Minutes</span><span className="text-gray-300">100% — full credit</span></div>
                   <div className="flex justify-between"><span className="text-green-300">Hours</span><span className="text-gray-300">90% — near-full credit</span></div>
-                  <div className="flex justify-between"><span className="text-yellow-400">Days</span><span className="text-gray-300">70% — moderate credit</span></div>
+                  <div className="flex justify-between"><span className="text-cyan-400">Days</span><span className="text-gray-300">70% — moderate credit</span></div>
                   <div className="flex justify-between"><span className="text-cyan-400">Weeks</span><span className="text-gray-300">40% — limited credit</span></div>
                   <div className="flex justify-between"><span className="text-red-400">Months</span><span className="text-gray-300">10% — minimal credit</span></div>
                 </div>
