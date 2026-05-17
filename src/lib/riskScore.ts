@@ -12,16 +12,16 @@ const SPEED_FACTORS: Record<FlexSpeed, number> = {
 
 // ── Grade Table ──
 const GRADE_TABLE: GradeInfo[] = [
-  { grade: 'AAA', rating: 'Optimal', capacityDesc: 'Covers 90-100% of scenarios', flexibilityDesc: 'Unrivaled flexibility', narrative: 'The highest level of performance in both capacity and flexibility, indicating top-tier operational efficiency and the lowest level of risk.', color: '#1a6b3c' },
-  { grade: 'AA', rating: 'Excellent', capacityDesc: 'Covers 80-89% of scenarios', flexibilityDesc: 'Superior flexibility', narrative: 'Excellent capacity and flexibility, suggesting a very well-managed operation with minor room for improvement.', color: '#2d8f4e' },
-  { grade: 'A', rating: 'Strong', capacityDesc: 'Covers 70-79% of scenarios', flexibilityDesc: 'High flexibility', narrative: 'Good capacity and flexibility with some room for improvement, indicating a solid operational foundation.', color: '#4caf50' },
-  { grade: 'BBB', rating: 'Good', capacityDesc: 'Covers 60-69% of scenarios', flexibilityDesc: 'Consistent flexibility', narrative: 'Adequate capacity and/or flexibility. More significant improvements are needed to balance risks effectively.', color: '#8bc34a' },
+  { grade: 'AAA', rating: 'Optimal', capacityDesc: 'Covers 90-100% of scenarios', flexibilityDesc: 'Unrivaled flexibility', narrative: 'The highest level of performance in both capacity and flexibility, indicating top-tier operational efficiency and the lowest level of risk.', color: '#047857' },
+  { grade: 'AA', rating: 'Excellent', capacityDesc: 'Covers 80-89% of scenarios', flexibilityDesc: 'Superior flexibility', narrative: 'Excellent capacity and flexibility, suggesting a very well-managed operation with minor room for improvement.', color: '#059669' },
+  { grade: 'A', rating: 'Strong', capacityDesc: 'Covers 70-79% of scenarios', flexibilityDesc: 'High flexibility', narrative: 'Good capacity and flexibility with some room for improvement, indicating a solid operational foundation.', color: '#10b981' },
+  { grade: 'BBB', rating: 'Good', capacityDesc: 'Covers 60-69% of scenarios', flexibilityDesc: 'Consistent flexibility', narrative: 'Adequate capacity and/or flexibility. More significant improvements are needed to balance risks effectively.', color: '#22c55e' },
   { grade: 'BB', rating: 'Satisfactory', capacityDesc: 'Covers 50-59% of scenarios', flexibilityDesc: 'Moderate flexibility', narrative: 'Sub-optimal capacity and/or flexibility. Clear need for improvement in the management of operational risk.', color: '#22d3ee' },
   { grade: 'B', rating: 'Inadequate', capacityDesc: 'Covers 40-49% of scenarios', flexibilityDesc: 'Limited flexibility', narrative: 'Weak capacity and flexibility management. Significant efforts are needed to improve risk balance.', color: '#0891b2' },
-  { grade: 'CCC', rating: 'Poor', capacityDesc: 'Covers 30-39% of scenarios', flexibilityDesc: 'Restricted flexibility', narrative: 'Very weak rating. Under-resourced and lacking flexibility, posing high operational risk.', color: '#ff5722' },
-  { grade: 'CC', rating: 'Compromised', capacityDesc: 'Covers 20-29% of scenarios', flexibilityDesc: 'Constrained flexibility', narrative: 'Extremely weak rating. Severe capacity and flexibility issues requiring immediate attention.', color: '#e53935' },
-  { grade: 'D', rating: 'Distressed', capacityDesc: 'Covers 10-19% of scenarios', flexibilityDesc: 'Scarce flexibility', narrative: 'Critical risk. Imminent risk of significant operational disruption.', color: '#b71c1c' },
-  { grade: 'D-', rating: 'Critical', capacityDesc: 'Covers less than 10% of scenarios', flexibilityDesc: 'Minimal flexibility', narrative: 'Extreme risk level. Immediate intervention is necessary.', color: '#7f0000' },
+  { grade: 'CCC', rating: 'Poor', capacityDesc: 'Covers 30-39% of scenarios', flexibilityDesc: 'Restricted flexibility', narrative: 'Very weak rating. Under-resourced and lacking flexibility, posing high operational risk.', color: '#3b82f6' },
+  { grade: 'CC', rating: 'Compromised', capacityDesc: 'Covers 20-29% of scenarios', flexibilityDesc: 'Constrained flexibility', narrative: 'Extremely weak rating. Severe capacity and flexibility issues requiring immediate attention.', color: '#ef4444' },
+  { grade: 'D', rating: 'Distressed', capacityDesc: 'Covers 10-19% of scenarios', flexibilityDesc: 'Scarce flexibility', narrative: 'Critical risk. Imminent risk of significant operational disruption.', color: '#991b1b' },
+  { grade: 'D-', rating: 'Critical', capacityDesc: 'Covers less than 10% of scenarios', flexibilityDesc: 'Minimal flexibility', narrative: 'Extreme risk level. Immediate intervention is necessary.', color: '#7f1d1d' },
 ]
 
 export function scoreToGrade(score: number): GradeInfo {

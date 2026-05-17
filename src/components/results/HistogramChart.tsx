@@ -141,7 +141,7 @@ export default function HistogramChart({ bins, cdfPoints, budgetedStaff, mean, f
               type: 'line' as const,
               xMin: meanLabelIdx,
               xMax: meanLabelIdx,
-              borderColor: '#fbbf24',
+              borderColor: '#22d3ee',
               borderWidth: 2,
               borderDash: [3, 3],
               label: {

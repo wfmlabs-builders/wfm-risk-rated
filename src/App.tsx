@@ -356,16 +356,16 @@ export default function App() {
               <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-2">Rating Scale</p>
               <div className="space-y-1">
                 {[
-                  { grade: 'AAA', label: 'Optimal', range: '90-100%', color: '#1a6b3c' },
-                  { grade: 'AA', label: 'Excellent', range: '80-89%', color: '#2d8f4e' },
-                  { grade: 'A', label: 'Strong', range: '70-79%', color: '#4caf50' },
-                  { grade: 'BBB', label: 'Good', range: '60-69%', color: '#8bc34a' },
+                  { grade: 'AAA', label: 'Optimal', range: '90-100%', color: '#047857' },
+                  { grade: 'AA', label: 'Excellent', range: '80-89%', color: '#059669' },
+                  { grade: 'A', label: 'Strong', range: '70-79%', color: '#10b981' },
+                  { grade: 'BBB', label: 'Good', range: '60-69%', color: '#22c55e' },
                   { grade: 'BB', label: 'Satisfactory', range: '50-59%', color: '#22d3ee' },
                   { grade: 'B', label: 'Inadequate', range: '40-49%', color: '#0891b2' },
-                  { grade: 'CCC', label: 'Poor', range: '30-39%', color: '#ff5722' },
-                  { grade: 'CC', label: 'Compromised', range: '20-29%', color: '#e53935' },
-                  { grade: 'D', label: 'Distressed', range: '10-19%', color: '#b71c1c' },
-                  { grade: 'D-', label: 'Critical', range: '<10%', color: '#7f0000' },
+                  { grade: 'CCC', label: 'Poor', range: '30-39%', color: '#3b82f6' },
+                  { grade: 'CC', label: 'Compromised', range: '20-29%', color: '#ef4444' },
+                  { grade: 'D', label: 'Distressed', range: '10-19%', color: '#991b1b' },
+                  { grade: 'D-', label: 'Critical', range: '<10%', color: '#7f1d1d' },
                 ].map((g) => (
                   <div key={g.grade} className={`flex items-center justify-between text-[10px] px-1 py-0.5 rounded ${risk.totalGrade.grade === g.grade ? 'bg-brand-500/10' : ''}`}>
                     <div className="flex items-center gap-2">
@@ -504,16 +504,16 @@ export default function App() {
                 </p>
                 <div className="bg-card rounded border border-card-border p-3">
                   <div className="grid grid-cols-2 gap-x-4 gap-y-1 text-[11px]">
-                    <div className="flex justify-between"><span style={{ color: '#1a6b3c' }} className="font-bold">AAA</span><span className="text-gray-400">Optimal — lowest risk, highest coverage</span></div>
-                    <div className="flex justify-between"><span style={{ color: '#2d8f4e' }} className="font-bold">AA</span><span className="text-gray-400">Excellent — very well managed</span></div>
-                    <div className="flex justify-between"><span style={{ color: '#4caf50' }} className="font-bold">A</span><span className="text-gray-400">Strong — solid foundation</span></div>
-                    <div className="flex justify-between"><span style={{ color: '#8bc34a' }} className="font-bold">BBB</span><span className="text-gray-400">Good — some room for improvement</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#047857' }} className="font-bold">AAA</span><span className="text-gray-400">Optimal — lowest risk, highest coverage</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#059669' }} className="font-bold">AA</span><span className="text-gray-400">Excellent — very well managed</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#10b981' }} className="font-bold">A</span><span className="text-gray-400">Strong — solid foundation</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#22c55e' }} className="font-bold">BBB</span><span className="text-gray-400">Good — some room for improvement</span></div>
                     <div className="flex justify-between"><span style={{ color: '#22d3ee' }} className="font-bold">BB</span><span className="text-gray-400">Satisfactory — sub-optimal</span></div>
                     <div className="flex justify-between"><span style={{ color: '#0891b2' }} className="font-bold">B</span><span className="text-gray-400">Inadequate — significant gaps</span></div>
-                    <div className="flex justify-between"><span style={{ color: '#ff5722' }} className="font-bold">CCC</span><span className="text-gray-400">Poor — high operational risk</span></div>
-                    <div className="flex justify-between"><span style={{ color: '#e53935' }} className="font-bold">CC</span><span className="text-gray-400">Compromised — immediate attention</span></div>
-                    <div className="flex justify-between"><span style={{ color: '#b71c1c' }} className="font-bold">D</span><span className="text-gray-400">Distressed — near failure</span></div>
-                    <div className="flex justify-between"><span style={{ color: '#7f0000' }} className="font-bold">D-</span><span className="text-gray-400">Critical — immediate intervention</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#3b82f6' }} className="font-bold">CCC</span><span className="text-gray-400">Poor — high operational risk</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#ef4444' }} className="font-bold">CC</span><span className="text-gray-400">Compromised — immediate attention</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#991b1b' }} className="font-bold">D</span><span className="text-gray-400">Distressed — near failure</span></div>
+                    <div className="flex justify-between"><span style={{ color: '#7f1d1d' }} className="font-bold">D-</span><span className="text-gray-400">Critical — immediate intervention</span></div>
                   </div>
                 </div>
               </div>
